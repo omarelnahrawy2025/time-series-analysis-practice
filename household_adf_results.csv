@@ -1,0 +1,4 @@
+Time Series,ADF Statistic,P-value,Reject Unit Root
+Original,-5.284933147544481,5.883179238628498e-06,True
+First Difference,-14.010881366725949,3.7156757631469515e-26,True
+Seasonal Difference,-14.025311986307235,3.511950698191221e-26,True
